@@ -1,0 +1,89 @@
+# Squishy Bun
+
+> A glossy squishy bun with a tiny face. Press it, stretch it, squash it flat and watch it slowly rise back. Hold it hard and it gives up, dizzy. A tiny stress-relief toy, no sign-up.
+
+Squishy Bun (捏捏团子 (zh-CN), Bollito Blandito (es), Petit Mochi Tout Mou (fr), もちもちにぎにぎ (ja)) is a free browser toy at https://squish.integ.life/ by Integ Life. It opens straight into play: no sign-up, no download, no ads, no tutorial. It works with a mouse or a touchscreen on phones, tablets and computers.
+
+## How to play
+
+1. Press and hold the bun with a finger or the mouse. It flattens onto the desk and bulges out at the sides, with a soft dent where you press; two fingers press harder. Let go and it rises back slowly, like a slow-rise foam squishy.
+2. Drag from just outside its edge to stretch it. It pulls out like dough and snaps back with a wobble when you let go.
+3. Its face reacts: calm, then >_<, then dizzy spirals and a sweat drop. Hold a hard squeeze for about a second and it gives up with a squeaky wheeze and a line ("This is my job. I am fine."). Leave it alone and it dozes off; touch it and it wakes with a hop ("I was not asleep. I was proofing.").
+4. Use the bun button to give it a name and pick a skin: mochi, soup bun (小笼包 pleats), tangyuan or cat paw (猫爪捏捏). The name goes on a toothpick flag and on the sticky note, and both are added to the page link (?n=...&s=...), so a friend who opens it gets the same bun.
+
+## Facts
+
+- URL: https://squish.integ.life/
+- Price: free
+- Platforms: any modern web browser (desktop and mobile)
+- Languages: English, 简体中文 (Simplified Chinese), Español, Français and 日本語 (Japanese), picked from the browser language (default English)
+- Sound: synthesised live with the Web Audio API; vibration on Android
+- Made by: Integ Life (https://integ.life/), first published 2026-11-25
+
+## FAQ
+
+**Is there a squishy toy I can play with online?**
+Yes. Squishy Bun at squish.integ.life is a free virtual squishy. Press it with one or two fingers or drag its edge to stretch it; it bulges and slowly rises back like a slow-rise foam or mochi squishy. There is nothing to install and no account.
+
+**What happens if I squeeze too hard?**
+Hold a hard squeeze for about a second and the bun gives up: dizzy spiral eyes, a sweat drop, a squeaky wheeze and a deadpan line. It cannot be broken and there is no score to lose; let go and it slowly rises back.
+
+**Can I put a name on it?**
+Yes. Add a name and it appears on a small paper flag on a toothpick stuck in the bun, and on the sticky note beside it. The name is stored in the page link, so you can send a friend a bun named after your Monday.
+
+**Does it work on phones?**
+Yes. It is built for touch, including two fingers at once, and on Android it gives small vibration ticks as you squeeze. It also works with a mouse.
+
+**Is Squishy Bun free?**
+Yes. It is free, with no sign-up, no download and no ads. It runs in any modern browser on phones, tablets and computers.
+
+**Does it have sound and vibration?**
+Yes. The rubbery creak, the soft release, the wheeze and the wake-up boing are synthesised live in the browser with the Web Audio API, so there are no audio files to load. There is a sound on/off button, and on Android phones squeezing also gives small ticks of vibration; iPhone browsers do not support web vibration.
+
+**Which languages does it support?**
+English, 简体中文 (Simplified Chinese), Español, Français and 日本語 (Japanese). The language is picked automatically from your browser settings; any other language falls back to English.
+
+**Who made it?**
+Integ Life (integ.life). Squishy Bun is one of 36 small stress-relief toys, together with Charge Burst, Void Harvest, Glass Smash, Chain Pop, Knock on Wood, Lap Cat, Scratch That, Peel Off, Give It a Twirl, Tablecloth Trick, Smooth as Silk, Crispy Squish, Rubber Stamp, Perfect Pour, Light the Fuse, Zip It, Knife Skills, The Middle Scoop, Skipping Stones, Roll It Out, Worry Walnuts, Snip and Unfold, Pass It Down, Unbothered, Sweep Up, Blow on It, Keep Cool, Wind It Up, Fogged Up, Thread the Needle, Clean Break, Tangled Again, Keep It Up, Still Up?, It'll Fit. More games are at games.integ.life.
+
+**Is any personal data collected?**
+No account and no personal data. At most, anonymous usage statistics (page views and play counts) are collected.
+
+## Related
+
+- [Charge Burst](https://charge.integ.life/): Hold to annoy a pufferfish until it puffs up and blows its spines off.
+- [Void Harvest](https://void.integ.life/): Your cursor is a black hole: swallow the socks, receipts, client emails and Monday. Sometimes it gives one sock back.
+- [Glass Smash](https://smash.integ.life/): Smash a pane of glass with the word you hate written on it.
+- [Chain Pop](https://pop.integ.life/): A sheet of parcel bubble wrap that never runs out. One bubble refuses to pop.
+- [Knock on Wood](https://knock.integ.life/): Tap a wooden fish. Merit +1.
+- [Lap Cat](https://purr.integ.life/): Pet a soft, purring cat on your screen. Mind the belly.
+- [Scratch That](https://scratch.integ.life/): Scratch the silver off a card. Win a nap.
+- [Peel Off](https://peel.integ.life/): Peel the film off a brand-new phone. Then try to put the film down.
+- [Give It a Twirl](https://twirl.integ.life/): A new skirt on a dress form. Swipe to spin it and watch the hem fly out flat.
+- [Tablecloth Trick](https://yoink.integ.life/): Whip a silk tablecloth out from under Mum's bowls. Fast, or everything goes with it.
+- [Smooth as Silk](https://silk.integ.life/): A silk curtain at an open window. Drag it, let go, watch it fall back.
+- [Crispy Squish](https://crunch.integ.life/): Crack the fried crust off a squishy. Three minutes in the fryer, three seconds in your hand.
+- [Rubber Stamp](https://stamp.integ.life/): Swipe a memo away. The stamp does the rest.
+- [Perfect Pour](https://pour.integ.life/): Pour a beer at a night-market table. Hold to pour, tilt the glass, aim for seven parts beer to three parts foam.
+- [Light the Fuse](https://boom.integ.life/): Strike a match, carry the flame, light a string of firecrackers where they are banned.
+- [Zip It](https://zip.integ.life/): Pull a zip. Hear every tooth.
+- [Knife Skills](https://chop.integ.life/): A cleaver, a cucumber and a chef who grades how thin and even your slices are.
+- [The Middle Scoop](https://scoop.integ.life/): Half a watermelon and a spoon. Eat the middle scoop, or leave it for someone.
+- [Skipping Stones](https://skip.integ.life/): Skip stones across a lake at dusk. Skip the things you keep skipping.
+- [Roll It Out](https://roll.integ.life/): Roll out dumpling wrappers. Every stroke shapes the dough for good, and Mum names what you made.
+- [Worry Walnuts](https://pan.integ.life/): Circle your finger to roll a pair of collector's walnuts. One lap counts as a day; they darken for good.
+- [Snip and Unfold](https://snip.integ.life/): Cut a folded square of red paper, unfold it, and every cut is there eight times. Then it goes on the window under Grandma's.
+- [Pass It Down](https://clack.integ.life/): A Newton's cradle labelled with the org chart. Pull the boss; the middle does not move; only Me flies.
+- [Unbothered](https://stack.integ.life/): Stack mandarins labelled with your week on a capybara's flat head. It does not react. Not even when they fall.
+- [Sweep Up](https://sweep.integ.life/): Grandma's floor after the relatives leave. Sweep the seed shells into the dustpan, except the line in front of it, which never goes in.
+- [Blow on It](https://cart.integ.life/): The cartridge will not start. Take it out, blow on the contacts, push it back in, switch on. It works. Nobody knows why.
+- [Keep Cool](https://fan.integ.life/): Relatives' questions land on the desk as paper tags. Spread the folding fan, wave them away, slap it shut.
+- [Wind It Up](https://hop.integ.life/): Wind a tin frog and let go. Three turns stops it on the chalk line down the school desk; more and your deskmate complains.
+- [Fogged Up](https://fog.integ.life/): Draw on a fogged bus window in the evening rush. The water runs down through your drawing, and the fog grows back.
+- [Thread the Needle](https://thread.integ.life/): Grandma says your eyes are young. Bring the shaking thread end slowly to the eye of the needle.
+- [Clean Break](https://split.integ.life/): Pull a pair of disposable chopsticks apart. Where you hold and how fast you pull decide the break: clean, or one fat, one thin.
+- [Tangled Again](https://knot.integ.life/): Wired earphones in a tangle on a metro bench. Drag the bends until nothing crosses; three seconds in a pocket and they are tangled again.
+- [Keep It Up](https://kick.integ.life/): Ten minutes between classes. Tap under the falling feather shuttlecock to kick it back up, and keep the count going.
+- [Still Up?](https://sneak.integ.life/): Reading on your phone under the quilt. Hold to read, and go dark when the corridor light comes on under the door.
+- [It'll Fit](https://pack.integ.life/): Packing the car boot at the end of the New Year visit. Every time you slam it shut, Mum brings one more thing.
+- [Integ Games](https://games.integ.life/): more browser games
